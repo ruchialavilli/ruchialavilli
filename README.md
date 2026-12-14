@@ -15,5 +15,6 @@ I'm an aspiring reinforcement learning + robotics SWE who loves to build tools t
 | **Ocean Pets** | A pixel-art aquarium that lives in the VS Code sidebar | [Play with the aquarium](https://oceanpets.ruchi.tech) |
 | **Linalg Checker** | Check linear algebra done by hand, next to the NumPy code behind it | [Try the checker](https://calc.ruchi.tech) · [code](https://github.com/ruchialavilli/linalg-checker) |
 | **Telugu Word Reminders** | One Telugu word a day, from a real textbook | [Play the game](https://nighantuvu.ruchi.tech) |
+| **Vantage** | Describe a global catastrophe and watch five AI agents map how it cascades (innovAIte '26) | [Watch the demo](https://youtu.be/G8u38bIWW9Y) · [code](https://github.com/ruchialavilli/Vantage) |
 
 More, including Kapati and Productive Procrastination, at [projects.ruchi.tech](https://projects.ruchi.tech).
